@@ -1,74 +1,29 @@
-<div align="center">
+# PUP-SIS-Evaluation-Automator
 
-# PUP SIS Evaluation Automator
+A lightweight JavaScript snippet that automates filling out faculty evaluation surveys on the PUP Student Information System (SIS) portal. It selects your chosen rating (1 to 5) across survey sections and handles form submission directly from the browser console.
 
-**Fill out the PUP SIS faculty evaluation in seconds, not minutes.**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-Browser_Console-F7DF1E?logo=javascript&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-blue)
-
-</div>
-
----
-
-## Overview
-
-Clicking dozens of radio buttons for every faculty evaluation gets old fast. This lightweight JavaScript snippet does it for you. It finds the rating options (1 to 5) on the survey page, selects your chosen score, and submits the form.
-
-> [!WARNING]
-> **Disclaimer:** This project is for educational purposes only. Always review your answers before submitting.
+> **Disclaimer:** For educational purposes only. Always review your selected ratings and answers before final submission.
 
 ## Features
 
-- **Universal selection:** Picks answers by value instead of fixed IDs, so it works across different survey sections.
-- **Auto-submit:** Searches for the green **Submit** button and clicks it for you.
-- **Error handling:** Skips missing questions instead of crashing.
+- **Value-Based Selection:** Targets radio buttons by rating value rather than static IDs, keeping it compatible across different survey sections.
+- **Auto-Submit:** Uses a fallback search to locate and click the green Submit button automatically.
+- **Safe Error Handling:** Skips missing or unmatched questions without crashing the script.
+- **Zero Dependencies:** Runs directly in the browser console with no extensions or installations required.
 
 ## Quick Start
 
-### 1. Copy the script
+1. Open the raw script file: [eval-script.js](https://raw.githubusercontent.com/lewynj/PUP-SIS-Evaluation-Automator/refs/heads/main/eval-script.js).
+2. Press `Ctrl+A` to select all, then `Ctrl+C` to copy it to your clipboard.
+3. Log in to the PUP SIS Portal and navigate to your evaluation survey.
+4. Click **Evaluate Now** next to the faculty member you want to evaluate.
+5. Open Developer Tools by pressing `F12` (or `Ctrl+Shift+I`) and go to the **Console** tab.
+6. If the browser blocks pasting, type `allow pasting` and press `Enter`.
+7. Paste the copied script into the console.
+8. Locate the line `rating = 5` and change `5` to your preferred score (`1` to `5`).
+9. Press `Enter` to run the script and submit the form.
 
-Open the [raw script](https://raw.githubusercontent.com/leitusxnm/PUP-SIS-Evaluation-Automator/refs/heads/main/eval-script.js), press `Ctrl + A` to select everything, then `Ctrl + C` to copy it.
+## Usage Notes
 
-### 2. Open your evaluation form
-
-1. Log in to the **PUP SIS Portal**.
-2. Go to your survey.
-3. Click **Evaluate Now** next to a faculty member's name.
-
-### 3. Run the script
-
-1. Press `F12` to open developer tools, then click the **Console** tab.
-2. If the browser asks, type `allow pasting` and press `Enter`.
-3. Paste the script you copied.
-4. Find the line `rating = 5` and replace `5` with your chosen score (1 to 5).
-5. Press `Enter` to run it.
-
-## Configuration
-
-| Setting  | Default | Description                                  |
-| -------- | ------- | -------------------------------------------- |
-| `rating` | `5`     | The score applied to every question (1 to 5) |
-
-Example:
-
-```js
-rating = 4; // selects "4" for every question
-```
-
-## Troubleshooting
-
-| Problem                    | Fix                                                              |
-| -------------------------- | ---------------------------------------------------------------- |
-| Can't paste into console   | Type `allow pasting`, press `Enter`, then paste again.           |
-| Some answers aren't picked | Check them by hand. The page layout may have changed.            |
-| Form didn't submit         | Click the green **Submit** button yourself.                      |
-
-## Contributing
-
-Issues and pull requests are welcome. If the SIS layout changes and the script breaks, please open an issue with details.
-
-## Disclaimer
-
-This tool is not affiliated with or endorsed by PUP. You are responsible for how you use it and for the answers you submit.
+- Run the script separately for each faculty evaluation page.
+- Verify the raw script URL above points to your active branch and filename if you rename or move `eval-script.js`.
