@@ -1,12 +1,16 @@
 <div align="center">
 
-# PUP SIS Evaluation Automator
+  <img src="assets/header.png" alt="PUP SIS Evaluation Automator" width="380" />
 
-**Fill out the PUP SIS faculty evaluation in seconds, not minutes.**
+  <h1>PUP SIS Evaluation Automator</h1>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Browser_Console-F7DF1E?logo=javascript&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-blue)
+  <p><strong>Fill out the PUP SIS faculty evaluation in seconds, not minutes.</strong></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/JavaScript-Browser_Console-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/Purpose-Educational-blue?style=for-the-badge" alt="Purpose" />
+  </p>
 
 </div>
 
@@ -29,7 +33,7 @@ Clicking dozens of radio buttons for every faculty evaluation gets old fast. Thi
 
 ### 1. Copy the script
 
-Open the [raw script](https://raw.githubusercontent.com/leitusxnm/PUP-SIS-Evaluation-Automator/refs/heads/main/eval-script.js), press `Ctrl + A` to select everything, then `Ctrl + C` to copy it.
+Open the [raw script](https://raw.githubusercontent.com/lewynj/PUP-SIS-Evaluation-Automator/refs/heads/main/eval-script.js), press `Ctrl + A` to select everything, then `Ctrl + C` to copy it.
 
 ### 2. Open your evaluation form
 
